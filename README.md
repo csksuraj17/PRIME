@@ -40,7 +40,3 @@ By default, checkpoints, logs and CSVs go under `PRIME_MIntRec/` or `PRIME_MIntR
 | Gaussian-noise training and transfer to masking | `--train_corruption_family noise --cross_corruption_eval true --heldout_corruption_family mask` |
 
 Use `--eval_checkpoint PATH` with the matching architecture and diagnostic order to evaluate a saved checkpoint. The standard noise sweep perturbs input features before projection. The cross-corruption evaluation perturbs projected features. See `python train.py --help` for options.
-
-## Reproducibility
-
-The launch scripts are examples. Exact training commands and dependency versions for the reported runs have not been verified. The release requires separately prepared features and splits. It does not include the feature extractor, trained checkpoints, or dedicated pre/post-weight and precision-zeroing evaluations.
